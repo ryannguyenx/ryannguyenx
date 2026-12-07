@@ -16,8 +16,6 @@ I lead Developer Experience for the Axon Platform. Previously, I worked on core 
 
 I publish practical notes at [ryannguyenx.com/writing](https://ryannguyenx.com/writing).
 
-Featured: [Who regulates bank technology in Vietnam?](https://ryannguyenx.com/writing/who-regulates-bank-technology-in-vietnam)
-
 ## Connect
 
 - [Website](https://ryannguyenx.com)
